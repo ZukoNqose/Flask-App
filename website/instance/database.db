@@ -1,0 +1,46 @@
+CREATE DATABASE library;
+--BOOKS TABLE 
+CREATE TABLE books (
+    book_id INT PRIMARY KEY,
+    title VARCHAR(100) NOT NULL,
+    author VARCHAR(100) NOT NULL,
+    published_year INT,
+    genre VARCHAR(50),
+    available_copies INT 
+);
+--INSERT NEW BOOKS
+INSERT INTO books (book_id, title, author, published_year, genre, available_copies) VALUES
+(1, 'To Kill a Mockingbird', 'Harper Lee', 1960, 'Fiction', 5),
+(2, '1984', 'George Orwell', 1949, 'Dystopian', 3),
+(3, 'The Great Gatsby', 'F. Scott Fitzgerald', 1925, 'Classic', 4),
+(4, 'Pride and Prejudice', 'Jane Austen', 1813, 'Romance', 2),
+(5, 'Moby Dick', 'Herman Melville', 1851, 'Adventure', 1),
+(6, 'War and Peace', 'Leo Tolstoy', 1869, 'Historical Fiction', 2),
+(7, 'The Catcher in the Rye', 'J.D. Salinger', 1951, 'Fiction', 4),
+(8, 'The Hobbit', 'J.R.R. Tolkien', 1937, 'Fantasy', 5),
+(9, 'Fahrenheit 451', 'Ray Bradbury', 1953, 'Dystopian', 2),
+(10, 'Brave New World', 'Aldous Huxley', 1932, 'Dystopian', 3),
+(11, 'The Handmaid''s Tale', 'Margaret Atwood', 1985, 'Dystopian', 4),
+(12, 'The Road', 'Cormac McCarthy', 2006, 'Post-Apocalyptic', 2);
+
+--select all books
+SELECT * FROM books;
+
+CREATE TABLE customers (
+    customer_id INT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    phone VARCHAR(15)
+);
+--INSERT NEW CUSTOMERS
+INSERT INTO customers (customer_id, name, email, phone) VALUES
+(1, 'Alice Smith', 'alice@example.com', '123-456-7890'),
+(2, 'Bob Johnson', 'bob@example.com', '234-567-8901'),
+(3, 'Charlie Brown', 'charlie@example.com', '345-678-9012'),
+(4, 'David Wilson', 'david@example.com', '456-789-0123'),
+(5, 'Eva Green', 'eva@example.com', '567-890-1234'),
+(6, 'Frank Wright', 'frank@example.com', '678-901-2345'),
+(7, 'Grace Lee', 'grace@example.com', '789-012-3456'),
+(8, 'Henry Adams', 'henry@example.com', '890-123-4567'),
+(9, 'Isabella Martinez', 'isabella@example.com', '901-234-5678'),
+(10, 'Jack Thompson', 'jack@example.com', '012-345-6789');
